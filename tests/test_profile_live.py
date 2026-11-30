@@ -203,3 +203,19 @@ class LatestGameInventoryTests(unittest.TestCase):
             self.assertEqual(profile.catalog_category(public_repo(name)), "GAME / ENGINE")
             for key in ("heartbeat_products", "timeline_products", "feed_repos"):
                 self.assertTrue(any(item["repo"] == name for item in profile.CONFIG[key]))
+
+
+class MissingPublicSignalTests(unittest.TestCase):
+    def test_inaccessible_or_empty_commit_signal_does_not_crash(self):
+        with patch.object(profile, "safe_api", side_effect=[{}, []]):
+            snapshot = profile.fetch_repo_snapshot("unavailable-project")
+        self.assertEqual(snapshot["commit_message"], "")
+        self.assertEqual(snapshot["commit_date"], "")
+        self.assertEqual(snapshot["commit_sha"], "")
+
+    def test_empty_commit_message_keeps_real_metadata(self):
+        with patch.object(profile, "safe_api", side_effect=[{"default_branch": "main"}, [{"sha": "123456789", "commit": {"message": "", "committer": {"date": "2026-11-30T00:00:00Z"}}}]]):
+            snapshot = profile.fetch_repo_snapshot("public-project")
+        self.assertEqual(snapshot["commit_message"], "")
+        self.assertEqual(snapshot["commit_sha"], "1234567")
+        self.assertEqual(snapshot["commit_date"], "2026-11-30T00:00:00Z")

@@ -89,7 +89,8 @@ def fetch_repo_snapshot(repo_name: str) -> dict[str, Any]:
     commit = commits[0] if isinstance(commits, list) and commits else {}
     cmeta = commit.get("commit", {}) if isinstance(commit, dict) else {}
     ccommitter = cmeta.get("committer", {}) if isinstance(cmeta, dict) else {}
-    message = (cmeta.get("message") or "").splitlines()[0].strip()
+    message_lines = (cmeta.get("message") or "").splitlines()
+    message = message_lines[0].strip() if message_lines else ""
     date = ccommitter.get("date") or repo.get("pushed_at") or repo.get("updated_at") or ""
     return {
         "repo": repo_name,
