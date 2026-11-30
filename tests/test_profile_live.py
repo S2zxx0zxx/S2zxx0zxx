@@ -129,7 +129,7 @@ class CurrentFocusRenderingTests(unittest.TestCase):
     def test_terminal_does_not_claim_old_flagships_are_current_builds(self):
         svg = profile.generate_terminal(47)
         self.assertIn("ARKYVON Engine", svg)
-        self.assertIn("Global Chess", svg)
+        self.assertIn("Dragon Arena / Railway CEO", svg)
         self.assertNotIn("HARDENING", svg)
         self.assertNotIn("ToolsLab LLMs", svg)
 
@@ -193,3 +193,13 @@ class ProfileAssetIntegrationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LatestGameInventoryTests(unittest.TestCase):
+    def test_latest_games_are_mapped_and_tracked(self):
+        names = ("Dragon-Arena---Clash-Royal", "Railway-Ceo-", "Global-Chess-Ultimate-PVP-", "Royal-Ludo-Arena")
+        for name in names:
+            self.assertEqual(profile.classify_repo(public_repo(name)), "GAME")
+            self.assertEqual(profile.catalog_category(public_repo(name)), "GAME / ENGINE")
+            for key in ("heartbeat_products", "timeline_products", "feed_repos"):
+                self.assertTrue(any(item["repo"] == name for item in profile.CONFIG[key]))

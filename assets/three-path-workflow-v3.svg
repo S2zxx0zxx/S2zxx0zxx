@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="405" viewBox="0 0 1200 405" role="img" aria-labelledby="title desc">
 <title id="title">Three product routes: games, shipped apps and digital publications</title>
-<desc id="desc">Animated routing board, ARKYVON to chess and games, shipped FinCoPilot and ToolsLab to web and PWA products, and The Paisa Journal to finance articles.</desc>
+<desc id="desc">Animated routing board, ARKYVON to Dragon Arena, Railway CEO, chess and games, shipped FinCoPilot and ToolsLab to web and PWA products, and The Paisa Journal to finance articles.</desc>
 <defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#161616" stroke-opacity=".035" fill="none"/></pattern></defs>
 <style>
 @media(prefers-reduced-motion:reduce){circle animateMotion{display:none}}
@@ -18,7 +18,7 @@
  <path d="M212 205 L212 246" stroke="#916CFF" stroke-width="2" stroke-dasharray="5 5" fill="none" opacity=".6"/>
  <circle r="5" fill="#916CFF"><animateMotion path="M212 205 L212 246" dur="2.6s" repeatCount="indefinite"/></circle>
  <path d="M55 241 H368" stroke="#e7e3ee" stroke-width="1.5" stroke-dasharray="4 7"/>
- <g><circle cx="59" cy="265" r="4" fill="#916CFF"/><text x="74" y="270" font-size="15" fill="#696963">Global Chess</text></g><g><circle cx="59" cy="295" r="4" fill="#916CFF"/><text x="74" y="300" font-size="15" fill="#696963">Global Carrom</text></g><g><circle cx="59" cy="325" r="4" fill="#916CFF"/><text x="74" y="330" font-size="15" fill="#696963">Brain / IQ Puzzle</text></g></g><g>
+ <g><circle cx="59" cy="265" r="4" fill="#916CFF"/><text x="74" y="270" font-size="15" fill="#696963">Dragon Arena · Railway CEO</text></g><g><circle cx="59" cy="295" r="4" fill="#916CFF"/><text x="74" y="300" font-size="15" fill="#696963">Chess · Royal Ludo Arena</text></g><g><circle cx="59" cy="325" r="4" fill="#916CFF"/><text x="74" y="330" font-size="15" fill="#696963">Global Carrom · Brain / IQ Puzzle</text></g></g><g>
  <rect x="419" y="100" width="365" height="278" rx="24" fill="#fff" stroke="#deded8"/>
  <rect x="419" y="100" width="365" height="5" rx="2" fill="#D9AA52"/>
  <text x="443" y="136" font-family="Consolas,monospace" font-size="14" fill="#7a737e" letter-spacing="1">WEBSITES / APK</text>

@@ -31,9 +31,9 @@ I also build and grow **DigiRise India**, while continuously experimenting with 
 <table>
 <tr>
 <td width="25%" align="center"><!-- PROFILE_TRACKED_COUNT_START -->
-<b>58</b>
+<b>62</b>
 <!-- PROFILE_TRACKED_COUNT_END --><br/><sub>tracked repositories<br/>public live + private audit</sub></td>
-<td width="25%" align="center"><b>2</b><br/><sub>primary game development<br/>tracks in progress</sub></td>
+<td width="25%" align="center"><b>5</b><br/><sub>primary game development<br/>tracks in progress</sub></td>
 <td width="25%" align="center"><b>8</b><br/><sub>shipped products<br/>highlighted</sub></td>
 <td width="25%" align="center"><b>Engine · Games · Apps</b><br/><sub>current product<br/>focus</sub></td>
 </tr>
@@ -73,11 +73,29 @@ I also build and grow **DigiRise India**, while continuously experimenting with 
 
 ### Three routes: **Game engine → Games**, **Web / PWA apps**, **Blogs / Articles**
 
-The active development center is now **ARKYVON and game development**. Finance and AI products previously in this spotlight have moved to the shipped showcase below, while the publication track links to original finance writing.
+The active development center is **Dragon Arena, Railway CEO, ARKYVON and game development**, with Chess and Ludo retained as established game tracks. Finance and AI products previously in this spotlight have moved to the shipped showcase below, while the publication track links to original finance writing.
 
 <div align="center">
-<img src="./assets/building-now-v2.svg" alt="Currently building ARKYVON game engine and Global Chess" width="100%" />
+<img src="./assets/building-now-v2.svg" alt="Currently building Dragon Arena, Railway CEO, ARKYVON and Global Chess" width="100%" />
 </div>
+
+### **Dragon Arena** — Unity Android game development
+
+Five-mode gameplay and a Unity-based Android rebuild, with a major V5 upgrade spanning game UI, movement, economy and mobile release engineering. The v3 foundation is merged; V4/V5 development remains in draft review, not production release.
+
+`Unity` · `C#` · `Android` · `Gameplay systems` · `QA`
+
+**Current phase:** BUILDING · V5 upgrade.  
+**Repository:** [Dragon Arena](https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal) · [V5 PR #6](https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal/pull/6)
+
+### **Railway CEO** — railway company simulation
+
+Railway operations, route planning, rolling stock, company economy, accounting and persistent simulation. The consolidated V5 baseline is merged; extended engineering and scalability remediation continue in draft PR #4.
+
+`Simulation` · `Economy` · `Routing` · `Persistence` · `Performance profiling`
+
+**Current phase:** BUILDING / AUDIT · V5 engineering.  
+**Repository:** [Railway CEO](https://github.com/S2zxx0zxx/Railway-Ceo-) · [V5 baseline PR #2](https://github.com/S2zxx0zxx/Railway-Ceo-/pull/2) · [Active PR #4](https://github.com/S2zxx0zxx/Railway-Ceo-/pull/4)
 
 ### **ARKYVON** — reusable game-engine architecture
 
@@ -97,6 +115,18 @@ Offline-first chess foundations with legal-move handling, 2D/3D experience, brow
 **Current phase:** BUILDING · Playable foundation.  
 **Active development:** [Global Chess PR #1](https://github.com/S2zxx0zxx/Global-Chess-Online-PVP-/pull/1)
 
+### **Global Chess Ultimate** — offline chess beta foundation
+
+Royal 2D/3D chess UI, offline gameplay and local opponents. PR #7 is merged; resource and presentation upgrades remain in draft PRs #8 and #9. No production multiplayer claim.
+
+**Repository:** [Global Chess Ultimate](https://github.com/S2zxx0zxx/Global-Chess-Ultimate-PVP-) · [Merged PR #7](https://github.com/S2zxx0zxx/Global-Chess-Ultimate-PVP-/pull/7)
+
+### **Royal Ludo Arena** — offline board-game development
+
+Offline Ludo engine and AI, progression, native-style screens, 3D board, dice and pawns. PR #9 is merged; prototype rooms are not a verified live multiplayer service.
+
+**Repository:** [Royal Ludo Arena](https://github.com/S2zxx0zxx/Royal-Ludo-Arena) · [Merged PR #9](https://github.com/S2zxx0zxx/Royal-Ludo-Arena/pull/9)
+
 **Also queued:** [Global Carrom](https://github.com/S2zxx0zxx/Global-Carrom-Online-PVP-) and [Global Brain / IQ Puzzle](https://github.com/S2zxx0zxx/Global-Brain-Iq-Train-Puzzle) (early repository scaffolds).
 
 <br/>
@@ -111,9 +141,53 @@ Offline-first chess foundations with legal-move handling, 2D/3D experience, brow
 
 ### Engineering frontier · games, engine & creator infrastructure
 
-<sub>The former FinCoPilot / ToolsLab spotlight has moved into shipped products. Game development is the current workstream, with separate building/testing phase labels.</sub>
+<sub>The former FinCoPilot / ToolsLab spotlight has moved into shipped products. Dragon Arena and Railway CEO lead the current workstream, followed by engine and established board-game development; building/testing phase labels remain separate.</sub>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+<h4>Dragon Arena</h4>
+<img src="https://img.shields.io/badge/PHASE-BUILDING-27B66D?style=flat-square" alt="BUILDING" />
+
+<p>Unity Android V5 upgrade in draft; earlier v3 code is merged.</p>
+
+<a href="https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal"><img src="https://img.shields.io/badge/Explore-Repository-171717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Dragon Arena repository" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h4>Railway CEO</h4>
+<img src="https://img.shields.io/badge/PHASE-BUILDING-27B66D?style=flat-square" alt="BUILDING" />
+
+<p>Merged V5 baseline; extended simulation and performance remediation in draft.</p>
+
+<a href="https://github.com/S2zxx0zxx/Railway-Ceo-"><img src="https://img.shields.io/badge/Explore-Repository-171717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Railway CEO repository" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h4>Chess Ultimate</h4>
+<img src="https://img.shields.io/badge/PHASE-BUILDING-27B66D?style=flat-square" alt="BUILDING" />
+
+<p>Offline beta foundation merged; resource upgrades in draft.</p>
+
+<a href="https://github.com/S2zxx0zxx/Global-Chess-Ultimate-PVP-"><img src="https://img.shields.io/badge/Explore-Repository-171717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Chess Ultimate repository" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h4>Royal Ludo Arena</h4>
+<img src="https://img.shields.io/badge/PHASE-TESTING-8B5CF6?style=flat-square" alt="TESTING" />
+
+<p>Offline gameplay and 3D assets merged; production multiplayer is not verified.</p>
+
+<a href="https://github.com/S2zxx0zxx/Royal-Ludo-Arena"><img src="https://img.shields.io/badge/Explore-Repository-171717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Royal Ludo Arena repository" /></a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -288,17 +362,21 @@ Gaming and digital-store product focused on a direct, product-first shopping exp
 
 <br/>
 
-## `04` Featured seven
+## `04` Featured products
 
 | Rank | Product | What it represents | Portfolio state |
 |:--:|---|---|---|
-| **01** | **ARKYVON** | Game-engine architecture & reusable systems | 🟢 BUILDING · early scaffold |
-| **02** | **Global Chess** | Offline-first 2D/3D chess game | 🟢 BUILDING · active draft PR |
-| **03** | **FinCo-Pilot** | Finance and AI platform | ✅ SHIPPED · ongoing improvements |
-| **04** | **FitTrackAI** | AI fitness & nutrition product | ✅ Build + tests documented |
-| **05** | **ToolsLab LLMs / Toolshub** | AI / LLM tools platform | ✅ SHIPPED · maintained |
-| **06** | **DigiRise India** | Business / agency web + PWA platform | ✅ SHIPPED |
-| **07** | **FinCalc** | Finance calculator and content platform | ✅ VERIFIED showcase |
+| **01** | **Dragon Arena** | Unity Android game and five-mode V5 upgrade | 🟢 BUILDING · draft V5 |
+| **02** | **Railway CEO** | Railway company simulation and durable economy | 🟢 BUILDING / AUDIT · merged baseline, draft upgrade |
+| **03** | **ARKYVON** | Game-engine architecture & reusable systems | 🟢 BUILDING · early scaffold |
+| **04** | **Global Chess** | Offline-first 2D/3D chess game | 🟢 BUILDING · active draft PR |
+| **05** | **Global Chess Ultimate** | Offline chess beta and royal game UI | 🟢 BUILDING · merged baseline |
+| **06** | **Royal Ludo Arena** | Offline board gameplay and 3D assets | 🟣 TESTING · merged foundation |
+| **07** | **FinCo-Pilot** | Finance and AI platform | ✅ SHIPPED · ongoing improvements |
+| **08** | **FitTrackAI** | AI fitness & nutrition product | ✅ Build + tests documented |
+| **09** | **ToolsLab LLMs / Toolshub** | AI / LLM tools platform | ✅ SHIPPED · maintained |
+| **10** | **DigiRise India** | Business / agency web + PWA platform | ✅ SHIPPED |
+| **11** | **FinCalc** | Finance calculator and content platform | ✅ VERIFIED showcase |
 
 <sub>FitTrackAI is private, so private source isn't exposed. A shipped showcase badge is not independent release certification.</sub>
 
@@ -318,12 +396,16 @@ The constellation groups **public repositories** into product domains and highli
 
 <!-- PROFILE_REPO_CATALOG_START -->
 <details>
-<summary><b>Explore all 47 public repositories</b> · auto-synced repository index</summary>
+<summary><b>Explore all 51 public repositories</b> · auto-synced repository index</summary>
 
 <sub>Public metadata only · grouped by area · dates indicate repository activity, not product releases. Private repository names are not disclosed.</sub>
 
 <table>
 <tr><th align="left">Repository</th><th align="left">Area</th><th align="left">Last push</th><th align="left">About</th></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Global-Chess-Ultimate-PVP-"><b>Global-Chess-Ultimate-PVP-</b></a></td><td>GAME / ENGINE</td><td>—</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal"><b>Dragon-Arena---Clash-Royal</b></a></td><td>GAME / ENGINE</td><td>—</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Royal-Ludo-Arena"><b>Royal-Ludo-Arena</b></a></td><td>GAME / ENGINE</td><td>—</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Railway-Ceo-"><b>Railway-Ceo-</b></a></td><td>GAME / ENGINE</td><td>—</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/ARKYVON"><b>ARKYVON</b></a></td><td>GAME / ENGINE</td><td>—</td><td>Repository scaffold</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/GameMartStudios"><b>GameMartStudios</b></a></td><td>GAME / ENGINE</td><td>—</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Brain-Iq-Train-Puzzle"><b>Global-Brain-Iq-Train-Puzzle</b></a></td><td>GAME / ENGINE</td><td>—</td><td>Repository scaffold</td></tr>
@@ -376,7 +458,7 @@ The constellation groups **public repositories** into product domains and highli
 </details>
 <!-- PROFILE_REPO_CATALOG_END -->
 
-<sub>Inventory checkpoint (22 Nov 2026): 47 public repositories + 11 private repositories = 58 tracked. The public index is refreshed by the existing six-hour workflow when GitHub Actions runs. Private repo totals require a separate authenticated audit; repository-scoped automation cannot detect new private repositories automatically.</sub>
+<sub>Inventory checkpoint (30 Nov 2026): 51 public repositories + 11 private repositories = 62 tracked. The public index is refreshed by the existing six-hour workflow when GitHub Actions runs. Private repo totals require a separate authenticated audit; repository-scoped automation cannot detect new private repositories automatically.</sub>
 
 <br/>
 
@@ -402,7 +484,7 @@ The constellation groups **public repositories** into product domains and highli
 - **Backend / APIs:** Python, FastAPI, serverless functions, API-oriented services
 - **Data / auth:** PostgreSQL, Firebase, Supabase
 - **Infra / delivery:** Docker, GitHub Actions, Vercel, GitHub Pages
-- **Game systems:** Game architecture, TypeScript gameplay, 2D/3D rendering and physics adapters
+- **Game systems:** Unity / C#, game architecture, TypeScript gameplay, 2D/3D rendering, simulation, persistence and physics adapters
 - **AI:** LLM integration, agent workflows, MCP/RAG experiments, model-powered utilities
 - **Product growth:** SEO, original articles, content systems, analytics thinking, business positioning
 

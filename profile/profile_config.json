@@ -1,7 +1,27 @@
 {
   "user": "S2zxx0zxx",
-  "mapped_total": 58,
+  "mapped_total": 62,
   "heartbeat_products": [
+    {
+      "label": "Dragon Arena",
+      "repo": "Dragon-Arena---Clash-Royal",
+      "status": "BUILDING"
+    },
+    {
+      "label": "Railway CEO",
+      "repo": "Railway-Ceo-",
+      "status": "BUILDING"
+    },
+    {
+      "label": "Chess Ultimate",
+      "repo": "Global-Chess-Ultimate-PVP-",
+      "status": "BUILDING"
+    },
+    {
+      "label": "Royal Ludo Arena",
+      "repo": "Royal-Ludo-Arena",
+      "status": "TESTING"
+    },
     {
       "label": "FinCo-Pilot",
       "repo": "FinCo-pilot",
@@ -54,6 +74,30 @@
     }
   ],
   "timeline_products": [
+    {
+      "label": "Dragon Arena",
+      "repo": "Dragon-Arena---Clash-Royal",
+      "stage": "BUILD",
+      "active": true
+    },
+    {
+      "label": "Railway CEO",
+      "repo": "Railway-Ceo-",
+      "stage": "AUDIT",
+      "active": true
+    },
+    {
+      "label": "Chess Ultimate",
+      "repo": "Global-Chess-Ultimate-PVP-",
+      "stage": "BUILD",
+      "active": true
+    },
+    {
+      "label": "Royal Ludo Arena",
+      "repo": "Royal-Ludo-Arena",
+      "stage": "AUDIT",
+      "active": true
+    },
     {
       "label": "ToolsLab",
       "repo": "Toolshub",
@@ -118,6 +162,22 @@
   ],
   "feed_repos": [
     {
+      "label": "Dragon Arena",
+      "repo": "Dragon-Arena---Clash-Royal"
+    },
+    {
+      "label": "Railway CEO",
+      "repo": "Railway-Ceo-"
+    },
+    {
+      "label": "Chess Ultimate",
+      "repo": "Global-Chess-Ultimate-PVP-"
+    },
+    {
+      "label": "Royal Ludo Arena",
+      "repo": "Royal-Ludo-Arena"
+    },
+    {
       "label": "FinCo-Pilot",
       "repo": "FinCo-pilot"
     },
@@ -179,7 +239,7 @@
     }
   ],
   "private_count_verified": 11,
-  "private_count_verified_at": "2026-11-22",
+  "private_count_verified_at": "2026-11-30",
   "inventory_policy": "Public repositories refresh automatically; private count is a dated manual audit and is not publicly enumerated.",
   "editorial_publications": [
     {

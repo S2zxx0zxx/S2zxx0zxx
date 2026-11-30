@@ -202,7 +202,7 @@ def generate_terminal(public_count: int) -> str:
         ("00","BOOT","profile kernel","ONLINE","#27B66D"),
         ("01","MAP","repo universe",f"{public_count} PUBLIC / {public_count + CONFIG['private_count_verified']} TRACKED","#5468FF"),
         ("02","BUILD","ARKYVON Engine","ACTIVE","#27B66D"),
-        ("03","BUILD","Global Chess","ACTIVE","#27B66D"),
+        ("03","BUILD","Dragon Arena / Railway CEO","ACTIVE","#27B66D"),
         ("04","SYNC","GitHub signals","AUTO-REFRESH ARMED","#5468FF"),
     ]
     rows=[]
@@ -232,6 +232,7 @@ def classify_repo(repo: dict[str,Any]) -> str:
     desc=(repo.get('description') or '').lower()
     if (name=='arkyvon' or name.startswith('global-chess') or
             name.startswith('global-carrom') or name.startswith('global-brain') or
+            name.startswith(('dragon-arena','railway-ceo','royal-ludo')) or
             'gamemart' in name):
         return 'GAME'
     if 'clipper' in name or 'music-photo' in name or 'satzzxzxx-labs' in name:
@@ -259,7 +260,7 @@ def generate_constellation(repos: list[dict[str,Any]]) -> str:
             'BUSINESS':'#27B66D','CREATOR':'#C58CFF','LEARN':'#E3B341','SYSTEMS':'#DB6D28'}
     grouped={k:[] for k in centers}
     for r in repos: grouped[classify_repo(r)].append(r)
-    flagships={'ARKYVON':'ENGINE','Global-Chess-Online-PVP-':'CHESS','Unlimited-Auto-Cut-Clipper-Tool':'CLIP',
+    flagships={'ARKYVON':'ENGINE','Global-Chess-Online-PVP-':'CHESS','Dragon-Arena---Clash-Royal':'DRAGON','Railway-Ceo-':'RAILWAY','Global-Chess-Ultimate-PVP-':'ULTIMATE','Royal-Ludo-Arena':'LUDO','Unlimited-Auto-Cut-Clipper-Tool':'CLIP',
                'OpenXdrive':'DRIVE','FinCo-pilot':'FINCO','Toolshub':'TOOLS','DigiRise-India':'DIGIRISE',
                'financeCalculator-Ind-v6.0-':'FINCALC','Zenvy-AI':'ZENVY','Bharat-OS':'BHARAT'}
     clusters=[]; lines=[]; nodes=[]
@@ -338,7 +339,7 @@ COUNT_END = "<!-- PROFILE_TRACKED_COUNT_END -->"
 def catalog_category(repo: dict[str, Any]) -> str:
     """Presentation labels only: never infer product readiness from repo names."""
     name = str(repo.get("name") or "").lower()
-    if name == "arkyvon" or name.startswith("global-chess") or name.startswith("global-carrom") or name.startswith("global-brain") or "gamemart" in name:
+    if name == "arkyvon" or name.startswith("global-chess") or name.startswith("global-carrom") or name.startswith("global-brain") or name.startswith(("dragon-arena", "railway-ceo", "royal-ludo")) or "gamemart" in name:
         return "GAME / ENGINE"
     if "clipper" in name or "music-photo" in name:
         return "CREATOR TOOLS"
