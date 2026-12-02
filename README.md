@@ -403,13 +403,13 @@ The constellation groups **public repositories** into product domains and highli
 <table>
 <tr><th align="left">Repository</th><th align="left">Area</th><th align="left">Last push</th><th align="left">About</th></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/ARKYVON"><b>ARKYVON</b></a></td><td>GAME / ENGINE</td><td>21 Nov 2026</td><td>GAME ENGINECreate Worlds. Build Beyond.One Engine. Infinite Possibilities.</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal"><b>Dragon-Arena---Clash-Royal</b></a></td><td>GAME / ENGINE</td><td>30 Nov 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal"><b>Dragon-Arena---Clash-Royal</b></a></td><td>GAME / ENGINE</td><td>1 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/GameMartStudios"><b>GameMartStudios</b></a></td><td>GAME / ENGINE</td><td>7 Apr 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Brain-Iq-Train-Puzzle"><b>Global-Brain-Iq-Train-Puzzle</b></a></td><td>GAME / ENGINE</td><td>16 Nov 2026</td><td>Repository scaffold</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Carrom-Online-PVP-"><b>Global-Carrom-Online-PVP-</b></a></td><td>GAME / ENGINE</td><td>16 Nov 2026</td><td>Repository scaffold</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Chess-Online-PVP-"><b>Global-Chess-Online-PVP-</b></a></td><td>GAME / ENGINE</td><td>22 Nov 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Chess-Ultimate-PVP-"><b>Global-Chess-Ultimate-PVP-</b></a></td><td>GAME / ENGINE</td><td>25 Nov 2026</td><td>Public repository</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/Railway-Ceo-"><b>Railway-Ceo-</b></a></td><td>GAME / ENGINE</td><td>1 Dec 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Railway-Ceo-"><b>Railway-Ceo-</b></a></td><td>GAME / ENGINE</td><td>2 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Royal-Ludo-Arena"><b>Royal-Ludo-Arena</b></a></td><td>GAME / ENGINE</td><td>25 Nov 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/bribes-fyi"><b>bribes-fyi</b></a></td><td>FINANCE</td><td>17 Aug 2026</td><td>Clone of bribes.fyi — India&#x27;s crowdsourced anonymous bribe registry</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/financeCalculator-Ind-v6.0-"><b>financeCalculator-Ind-v6.0-</b></a></td><td>FINANCE</td><td>28 Sep 2026</td><td>🇮🇳 India&#x27;s #1 Free Finance Calculator Suite — 13 calculators (EMI, SIP, Tax, GST, F…</td></tr>
@@ -441,7 +441,7 @@ The constellation groups **public repositories** into product domains and highli
 <tr><td><a href="https://github.com/S2zxx0zxx/Comparemobiles"><b>Comparemobiles</b></a></td><td>WEB</td><td>3 Oct 2026</td><td>Full-stack smartphone discovery &amp; comparison platform ⚡ Compare phones, explore sou…</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/elitehub"><b>elitehub</b></a></td><td>WEB</td><td>15 Jul 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/liquid-lounge"><b>liquid-lounge</b></a></td><td>WEB</td><td>6 Apr 2026</td><td>🥃 Premium Bar &amp; Restaurant Website — The Liquid Lounge | Fine Drinks &amp; Dining | Est…</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/S2zxx0zxx"><b>S2zxx0zxx</b></a></td><td>WEB</td><td>30 Nov 2026</td><td>Personal GitHub Profile Repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/S2zxx0zxx"><b>S2zxx0zxx</b></a></td><td>WEB</td><td>1 Dec 2026</td><td>Personal GitHub Profile Repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/S2zxx0zxx.github.io"><b>S2zxx0zxx.github.io</b></a></td><td>WEB</td><td>26 Mar 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/satzxzxx.github.io"><b>satzxzxx.github.io</b></a></td><td>WEB</td><td>10 Oct 2025</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Satzzxzxx"><b>Satzzxzxx</b></a></td><td>WEB</td><td>30 Nov 2026</td><td>Public repository</td></tr>
