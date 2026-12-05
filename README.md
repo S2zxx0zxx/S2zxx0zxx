@@ -409,7 +409,7 @@ The constellation groups **public repositories** into product domains and highli
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Carrom-Online-PVP-"><b>Global-Carrom-Online-PVP-</b></a></td><td>GAME / ENGINE</td><td>16 Nov 2026</td><td>Repository scaffold</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Chess-Online-PVP-"><b>Global-Chess-Online-PVP-</b></a></td><td>GAME / ENGINE</td><td>22 Nov 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Chess-Ultimate-PVP-"><b>Global-Chess-Ultimate-PVP-</b></a></td><td>GAME / ENGINE</td><td>25 Nov 2026</td><td>Public repository</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/Railway-Ceo"><b>Railway-Ceo</b></a></td><td>GAME / ENGINE</td><td>4 Dec 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Railway-Ceo"><b>Railway-Ceo</b></a></td><td>GAME / ENGINE</td><td>5 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Royal-Ludo-Arena"><b>Royal-Ludo-Arena</b></a></td><td>GAME / ENGINE</td><td>25 Nov 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/bribes-fyi"><b>bribes-fyi</b></a></td><td>FINANCE</td><td>17 Aug 2026</td><td>Clone of bribes.fyi — India&#x27;s crowdsourced anonymous bribe registry</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/financeCalculator-Ind-v6.0-"><b>financeCalculator-Ind-v6.0-</b></a></td><td>FINANCE</td><td>28 Sep 2026</td><td>🇮🇳 India&#x27;s #1 Free Finance Calculator Suite — 13 calculators (EMI, SIP, Tax, GST, F…</td></tr>
