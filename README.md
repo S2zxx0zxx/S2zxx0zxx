@@ -403,7 +403,7 @@ The constellation groups **public repositories** into product domains and highli
 <table>
 <tr><th align="left">Repository</th><th align="left">Area</th><th align="left">Last push</th><th align="left">About</th></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/ARKYVON"><b>ARKYVON</b></a></td><td>GAME / ENGINE</td><td>21 Nov 2026</td><td>GAME ENGINECreate Worlds. Build Beyond.One Engine. Infinite Possibilities.</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal"><b>Dragon-Arena---Clash-Royal</b></a></td><td>GAME / ENGINE</td><td>8 Dec 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Dragon-Arena---Clash-Royal"><b>Dragon-Arena---Clash-Royal</b></a></td><td>GAME / ENGINE</td><td>24 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/GameMartStudios"><b>GameMartStudios</b></a></td><td>GAME / ENGINE</td><td>7 Apr 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Brain-Iq-Train-Puzzle"><b>Global-Brain-Iq-Train-Puzzle</b></a></td><td>GAME / ENGINE</td><td>16 Nov 2026</td><td>Repository scaffold</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Global-Carrom-Online-PVP-"><b>Global-Carrom-Online-PVP-</b></a></td><td>GAME / ENGINE</td><td>16 Nov 2026</td><td>Repository scaffold</td></tr>
@@ -437,7 +437,7 @@ The constellation groups **public repositories** into product domains and highli
 <tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-Brands"><b>DigiRise-Brands</b></a></td><td>BUSINESS</td><td>29 Aug 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-India"><b>DigiRise-India</b></a></td><td>BUSINESS</td><td>26 Nov 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Growpartner-Satzzxzxx"><b>Growpartner-Satzzxzxx</b></a></td><td>BUSINESS</td><td>11 Apr 2026</td><td>Public repository</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/After6.POS"><b>After6.POS</b></a></td><td>WEB</td><td>20 Dec 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/After6.POS"><b>After6.POS</b></a></td><td>WEB</td><td>24 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/CamPhish-Developers-Only-"><b>CamPhish-Developers-Only-</b></a></td><td>WEB</td><td>29 Apr 2025</td><td>Grab cam shots &amp; GPS location from target&#x27;s phone front camera or PC webcam just se…</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Comparemobiles"><b>Comparemobiles</b></a></td><td>WEB</td><td>3 Oct 2026</td><td>Full-stack smartphone discovery &amp; comparison platform ⚡ Compare phones, explore sou…</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/elitehub"><b>elitehub</b></a></td><td>WEB</td><td>15 Jul 2026</td><td>Public repository</td></tr>
