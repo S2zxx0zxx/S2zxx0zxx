@@ -451,7 +451,7 @@ The constellation groups **public repositories** into product domains and highli
 <tr><td><a href="https://github.com/S2zxx0zxx/Docxify"><b>Docxify</b></a></td><td>LEARN</td><td>18 Sep 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Git-track"><b>Git-track</b></a></td><td>LEARN</td><td>18 Sep 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Image-Scraping-Advanced-2.0.1"><b>Image-Scraping-Advanced-2.0.1</b></a></td><td>LEARN</td><td>13 Sep 2026</td><td>Public repository</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/Leetcode-Solutions"><b>Leetcode-Solutions</b></a></td><td>LEARN</td><td>12 Jul 2026</td><td>A collection of LeetCode questions to ace the coding interview! - Created using [Le…</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Leetcode-Solutions"><b>Leetcode-Solutions</b></a></td><td>LEARN</td><td>26 Dec 2026</td><td>A collection of LeetCode questions to ace the coding interview! - Created using [Le…</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/VsCode-Satzzxzxx"><b>VsCode-Satzzxzxx</b></a></td><td>LEARN</td><td>11 Jul 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Web-Article-Scrapping-Tool"><b>Web-Article-Scrapping-Tool</b></a></td><td>LEARN</td><td>13 Sep 2026</td><td>Public repository</td></tr>
 </table>
