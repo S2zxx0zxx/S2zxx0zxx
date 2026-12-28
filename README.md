@@ -435,7 +435,7 @@ The constellation groups **public repositories** into product domains and highli
 <tr><td><a href="https://github.com/S2zxx0zxx/OmniRoute-Satzzxzxx"><b>OmniRoute-Satzzxzxx</b></a></td><td>SYSTEMS</td><td>25 Jul 2026</td><td>Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 50…</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-Admin-beta-"><b>DigiRise-Admin-beta-</b></a></td><td>BUSINESS</td><td>2 Jul 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-Brands"><b>DigiRise-Brands</b></a></td><td>BUSINESS</td><td>29 Aug 2026</td><td>Public repository</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-India"><b>DigiRise-India</b></a></td><td>BUSINESS</td><td>26 Nov 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-India"><b>DigiRise-India</b></a></td><td>BUSINESS</td><td>28 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Growpartner-Satzzxzxx"><b>Growpartner-Satzzxzxx</b></a></td><td>BUSINESS</td><td>11 Apr 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/After6.POS"><b>After6.POS</b></a></td><td>WEB</td><td>24 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/CamPhish-Developers-Only-"><b>CamPhish-Developers-Only-</b></a></td><td>WEB</td><td>29 Apr 2025</td><td>Grab cam shots &amp; GPS location from target&#x27;s phone front camera or PC webcam just se…</td></tr>
