@@ -433,7 +433,7 @@ The constellation groups **public repositories** into product domains and highli
 <tr><td><a href="https://github.com/S2zxx0zxx/BT"><b>BT</b></a></td><td>SYSTEMS</td><td>6 Jun 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/codebase-memory-mcp-Satzzxzxx"><b>codebase-memory-mcp-Satzzxzxx</b></a></td><td>SYSTEMS</td><td>27 Jul 2026</td><td>High-performance code intelligence MCP server. Indexes codebases into a persistent…</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/OmniRoute-Satzzxzxx"><b>OmniRoute-Satzzxzxx</b></a></td><td>SYSTEMS</td><td>25 Jul 2026</td><td>Never stop coding. Free MIT AI gateway: one endpoint, 290+ providers (90+ free), 50…</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-Admin-beta-"><b>DigiRise-Admin-beta-</b></a></td><td>BUSINESS</td><td>2 Jul 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-Admin-beta-"><b>DigiRise-Admin-beta-</b></a></td><td>BUSINESS</td><td>30 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-Brands"><b>DigiRise-Brands</b></a></td><td>BUSINESS</td><td>29 Aug 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/DigiRise-India"><b>DigiRise-India</b></a></td><td>BUSINESS</td><td>30 Dec 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Growpartner-Satzzxzxx"><b>Growpartner-Satzzxzxx</b></a></td><td>BUSINESS</td><td>11 Apr 2026</td><td>Public repository</td></tr>
