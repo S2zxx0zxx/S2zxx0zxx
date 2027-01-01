@@ -413,7 +413,7 @@ The constellation groups **public repositories** into product domains and highli
 <tr><td><a href="https://github.com/S2zxx0zxx/Royal-Ludo-Arena"><b>Royal-Ludo-Arena</b></a></td><td>GAME / ENGINE</td><td>25 Nov 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/bribes-fyi"><b>bribes-fyi</b></a></td><td>FINANCE</td><td>17 Aug 2026</td><td>Clone of bribes.fyi — India&#x27;s crowdsourced anonymous bribe registry</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/financeCalculator-Ind-v6.0-"><b>financeCalculator-Ind-v6.0-</b></a></td><td>FINANCE</td><td>28 Sep 2026</td><td>🇮🇳 India&#x27;s #1 Free Finance Calculator Suite — 13 calculators (EMI, SIP, Tax, GST, F…</td></tr>
-<tr><td><a href="https://github.com/S2zxx0zxx/Fincopilot.App"><b>Fincopilot.App</b></a></td><td>FINANCE</td><td>31 Dec 2026</td><td>Public repository</td></tr>
+<tr><td><a href="https://github.com/S2zxx0zxx/Fincopilot.App"><b>Fincopilot.App</b></a></td><td>FINANCE</td><td>1 Jan 2027</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Flight-Fare-Prediction-Tool"><b>Flight-Fare-Prediction-Tool</b></a></td><td>FINANCE</td><td>18 Sep 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/MarketTrade-Insight-Ai"><b>MarketTrade-Insight-Ai</b></a></td><td>FINANCE</td><td>13 Sep 2026</td><td>Public repository</td></tr>
 <tr><td><a href="https://github.com/S2zxx0zxx/Airbnb-Price-Prediction-Software"><b>Airbnb-Price-Prediction-Software</b></a></td><td>AI</td><td>9 Aug 2026</td><td>Public repository</td></tr>
